@@ -167,3 +167,9 @@ The time it takes to execute this algorithm (assuming its a 5x5):
 Best case: O(n) = 36
 Average case: No clue
 Worst case: Probably a really long time
+
+```
+TODO:
+Fix some bugginess, in the asynchronousness
+
+```
