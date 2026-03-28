@@ -14,7 +14,7 @@ public class Tester {
         */
 
         long startTime = System.nanoTime();
-        Crossword finished = crossword.run(false, -1);
+        Crossword finished = crossword.solveWithCSP();
         long endTime = System.nanoTime();
         long duration = (endTime - startTime);
 

@@ -476,6 +476,15 @@ public class Crossword{
         return this;
     }
 
+    public Crossword solveWithCSP() {
+        CSPSolver solver = new CSPSolver(this.crossword, this.dictionary, this.crossword.length);
+        boolean success = solver.solve();
+        if (success) {
+            this.isComplete = true;
+        }
+        return this;
+    }
+
     public String toString() {
         String str = "";
         for(Character[] y : crossword) {
